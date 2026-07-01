@@ -65,20 +65,6 @@
     });
   }
 
-  /* ── Parallaxe légère sur les séparateurs ───────────────────────── */
-  const seps = document.querySelectorAll('.sep');
-
-  function updateParallax() {
-    const scrollY = window.scrollY;
-    seps.forEach(sep => {
-      const rect    = sep.getBoundingClientRect();
-      const visible = rect.top < window.innerHeight && rect.bottom > 0;
-      if (!visible) return;
-      const offset = (rect.top / window.innerHeight) * 12;
-      sep.style.transform = `translateY(${offset}px)`;
-    });
-  }
-
   /* ── Animations d'entrée au scroll (IntersectionObserver) ───────── */
   const animEls = document.querySelectorAll(
     '.temoignage-card, .tarif-card, .accordion-item, .vignette'
@@ -197,7 +183,6 @@
     requestAnimationFrame(() => {
       updateHeader();
       updateActiveNav();
-      updateParallax();
       ticking = false;
     });
   }, { passive: true });

@@ -12,6 +12,42 @@
 </head>
 <body>
 
+<!-- ═══════════════════ SPRITE SVG (icônes réutilisées) ═════════════ -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="leaf" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/>
+    <path id="leaf-sm" d="M0,0 C5,-15 18,-17 22,-3 C18,11 5,12 0,0Z"/>
+    <symbol id="ic-chevron" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </symbol>
+    <symbol id="ic-cal" viewBox="0 0 28 28">
+      <rect x="2" y="4" width="24" height="22" rx="4" stroke="currentColor" stroke-width="1.6" fill="none"/>
+      <path d="M2 11h24" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M9 2v4 M19 2v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="9" cy="18" r="1.5" fill="currentColor"/>
+      <circle cx="14" cy="18" r="1.5" fill="currentColor"/>
+      <circle cx="19" cy="18" r="1.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-cal-fri" viewBox="0 0 28 28">
+      <rect x="2" y="4" width="24" height="22" rx="4" stroke="currentColor" stroke-width="1.6" fill="none"/>
+      <path d="M2 11h24" stroke="currentColor" stroke-width="1.6"/>
+      <path d="M9 2v4 M19 2v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <circle cx="9" cy="18" r="1.5" fill="currentColor"/>
+      <circle cx="14" cy="18" r="1.5" fill="currentColor"/>
+      <circle cx="19" cy="18" r="1.5" fill="currentColor"/>
+      <circle cx="9" cy="23" r="1.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="ic-sun" viewBox="0 0 20 20">
+      <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+      <path d="M10 2v2 M10 16v2 M2 10h2 M16 10h2 M4.2 4.2l1.4 1.4 M14.4 14.4l1.4 1.4 M4.2 15.8l1.4-1.4 M14.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ic-moon" viewBox="0 0 20 20">
+      <path d="M3 14a7 7 0 0114 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <path d="M10 7v2 M6 8.5l1 1.7 M14 8.5l-1 1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+    </symbol>
+  </defs>
+</svg>
+
 <!-- ═══════════════════ HEADER / NAV ════════════════════════════════ -->
 <header class="site-header" id="top">
   <div class="container header-inner">
@@ -107,17 +143,16 @@
 <!-- ─── Séparateur ─── -->
 <div class="sep" data-fill="#FAF6F0" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,50 C360,10 720,88 1080,30 C1260,10 1380,55 1440,50 L1440,90 L0,90Z" fill="#FAF6F0"/>
-    <use href="#lf" transform="translate(70,35) rotate(-28)"         fill="#C0614A" opacity=".60"/>
-    <use href="#lf" transform="translate(210,20) rotate(18) scale(1.25)" fill="#4A7C8E" opacity=".55"/>
-    <use href="#lf" transform="translate(380,42) rotate(-12) scale(.9)"  fill="#C9A227" opacity=".60"/>
-    <use href="#lf" transform="translate(540,22) rotate(32)"         fill="#E8917A" opacity=".50"/>
-    <use href="#lf" transform="translate(700,45) rotate(-8) scale(1.1)"  fill="#C0614A" opacity=".55"/>
-    <use href="#lf" transform="translate(870,18) rotate(22) scale(.85)"  fill="#4A7C8E" opacity=".60"/>
-    <use href="#lf" transform="translate(1030,40) rotate(-20) scale(1.15)" fill="#C9A227" opacity=".52"/>
-    <use href="#lf" transform="translate(1200,26) rotate(14)"        fill="#C0614A" opacity=".58"/>
-    <use href="#lf" transform="translate(1370,38) rotate(-35) scale(.95)" fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(70,35) rotate(-28)"         fill="#C0614A" opacity=".60"/>
+    <use href="#leaf" transform="translate(210,20) rotate(18) scale(1.25)" fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(380,42) rotate(-12) scale(.9)"  fill="#C9A227" opacity=".60"/>
+    <use href="#leaf" transform="translate(540,22) rotate(32)"         fill="#E8917A" opacity=".50"/>
+    <use href="#leaf" transform="translate(700,45) rotate(-8) scale(1.1)"  fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(870,18) rotate(22) scale(.85)"  fill="#4A7C8E" opacity=".60"/>
+    <use href="#leaf" transform="translate(1030,40) rotate(-20) scale(1.15)" fill="#C9A227" opacity=".52"/>
+    <use href="#leaf" transform="translate(1200,26) rotate(14)"        fill="#C0614A" opacity=".58"/>
+    <use href="#leaf" transform="translate(1370,38) rotate(-35) scale(.95)" fill="#4A7C8E" opacity=".55"/>
   </svg>
 </div>
 
@@ -180,17 +215,16 @@
 <!-- ─── Séparateur ─── -->
 <div class="sep" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf2" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,40 C240,85 480,5 720,50 C960,90 1200,10 1440,45 L1440,90 L0,90Z" fill="#EBF3F6"/>
-    <use href="#lf2" transform="translate(90,30) rotate(-22)"         fill="#C0614A" opacity=".58"/>
-    <use href="#lf2" transform="translate(250,18) rotate(20) scale(1.2)"  fill="#C9A227" opacity=".55"/>
-    <use href="#lf2" transform="translate(430,43) rotate(-15) scale(.88)" fill="#4A7C8E" opacity=".60"/>
-    <use href="#lf2" transform="translate(600,20) rotate(30)"         fill="#C0614A" opacity=".52"/>
-    <use href="#lf2" transform="translate(760,45) rotate(-5) scale(1.1)"  fill="#E8917A" opacity=".55"/>
-    <use href="#lf2" transform="translate(930,22) rotate(18) scale(.9)"   fill="#C9A227" opacity=".58"/>
-    <use href="#lf2" transform="translate(1090,40) rotate(-28) scale(1.2)" fill="#4A7C8E" opacity=".50"/>
-    <use href="#lf2" transform="translate(1260,24) rotate(12)"        fill="#C0614A" opacity=".60"/>
-    <use href="#lf2" transform="translate(1400,36) rotate(-30)"       fill="#C9A227" opacity=".52"/>
+    <use href="#leaf" transform="translate(90,30) rotate(-22)"         fill="#C0614A" opacity=".58"/>
+    <use href="#leaf" transform="translate(250,18) rotate(20) scale(1.2)"  fill="#C9A227" opacity=".55"/>
+    <use href="#leaf" transform="translate(430,43) rotate(-15) scale(.88)" fill="#4A7C8E" opacity=".60"/>
+    <use href="#leaf" transform="translate(600,20) rotate(30)"         fill="#C0614A" opacity=".52"/>
+    <use href="#leaf" transform="translate(760,45) rotate(-5) scale(1.1)"  fill="#E8917A" opacity=".55"/>
+    <use href="#leaf" transform="translate(930,22) rotate(18) scale(.9)"   fill="#C9A227" opacity=".58"/>
+    <use href="#leaf" transform="translate(1090,40) rotate(-28) scale(1.2)" fill="#4A7C8E" opacity=".50"/>
+    <use href="#leaf" transform="translate(1260,24) rotate(12)"        fill="#C0614A" opacity=".60"/>
+    <use href="#leaf" transform="translate(1400,36) rotate(-30)"       fill="#C9A227" opacity=".52"/>
   </svg>
 </div>
 
@@ -207,7 +241,7 @@
       <div class="accordion-item">
         <button class="accordion-trigger" aria-expanded="false">
           <span>Qu'est-ce que c'est&nbsp;?</span>
-          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-chevron"/></svg></span>
         </button>
         <div class="accordion-panel" hidden>
           <p>La kinésiologie est une pratique de bien-être qui utilise le <strong>test musculaire</strong> comme outil de communication avec le corps. Elle s'appuie sur les connaissances de la médecine traditionnelle chinoise (méridiens, points d'acupuncture), de la chiropractie et de la neurologie pour identifier et lever les blocages physiques, émotionnels et mentaux.</p>
@@ -217,7 +251,7 @@
       <div class="accordion-item">
         <button class="accordion-trigger" aria-expanded="false">
           <span>Comment ça marche&nbsp;?</span>
-          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-chevron"/></svg></span>
         </button>
         <div class="accordion-panel" hidden>
           <p>Lorsque le praticien applique une légère pression sur un muscle, le corps répond par un maintien ou un relâchement. Ce signal, comme un bio-feedback naturel, permet de détecter les zones de stress, les émotions bloquées, les croyances limitantes.</p>
@@ -227,7 +261,7 @@
       <div class="accordion-item">
         <button class="accordion-trigger" aria-expanded="false">
           <span>Comment se déroule une séance&nbsp;?</span>
-          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-chevron"/></svg></span>
         </button>
         <div class="accordion-panel" hidden>
           <p>La séance dure environ <strong>60 minutes</strong>. Elle commence par un échange sur ce que vous traversez et ce que vous souhaitez travailler. Vous restez habillé(e) et allongé(e) sur la table de soins.</p>
@@ -264,17 +298,16 @@
 <!-- ─── Séparateur (bleu-clair → moutarde clair) ─── -->
 <div class="sep" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf3a" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,50 C360,88 720,8 1080,52 C1260,72 1380,30 1440,50 L1440,90 L0,90Z" fill="#FBF7E8"/>
-    <use href="#lf3a" transform="translate(65,34) rotate(-30)"         fill="#4A7C8E" opacity=".55"/>
-    <use href="#lf3a" transform="translate(210,18) rotate(24) scale(1.2)"  fill="#C0614A" opacity=".52"/>
-    <use href="#lf3a" transform="translate(385,46) rotate(-12) scale(.9)"  fill="#C9A227" opacity=".60"/>
-    <use href="#lf3a" transform="translate(555,22) rotate(30)"         fill="#4A7C8E" opacity=".50"/>
-    <use href="#lf3a" transform="translate(715,48) rotate(-8) scale(1.1)"  fill="#C0614A" opacity=".55"/>
-    <use href="#lf3a" transform="translate(890,20) rotate(20) scale(.9)"   fill="#C9A227" opacity=".58"/>
-    <use href="#lf3a" transform="translate(1055,44) rotate(-26) scale(1.15)" fill="#E8917A" opacity=".48"/>
-    <use href="#lf3a" transform="translate(1230,26) rotate(14)"        fill="#4A7C8E" opacity=".55"/>
-    <use href="#lf3a" transform="translate(1390,40) rotate(-28)"       fill="#C0614A" opacity=".52"/>
+    <use href="#leaf" transform="translate(65,34) rotate(-30)"         fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(210,18) rotate(24) scale(1.2)"  fill="#C0614A" opacity=".52"/>
+    <use href="#leaf" transform="translate(385,46) rotate(-12) scale(.9)"  fill="#C9A227" opacity=".60"/>
+    <use href="#leaf" transform="translate(555,22) rotate(30)"         fill="#4A7C8E" opacity=".50"/>
+    <use href="#leaf" transform="translate(715,48) rotate(-8) scale(1.1)"  fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(890,20) rotate(20) scale(.9)"   fill="#C9A227" opacity=".58"/>
+    <use href="#leaf" transform="translate(1055,44) rotate(-26) scale(1.15)" fill="#E8917A" opacity=".48"/>
+    <use href="#leaf" transform="translate(1230,26) rotate(14)"        fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(1390,40) rotate(-28)"       fill="#C0614A" opacity=".52"/>
   </svg>
 </div>
 
@@ -352,17 +385,16 @@
 <!-- ─── Séparateur (moutarde clair → terra-doux) ─── -->
 <div class="sep" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf3b" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,55 C360,15 720,85 1080,35 C1260,15 1380,62 1440,55 L1440,90 L0,90Z" fill="#FBF0ED"/>
-    <use href="#lf3b" transform="translate(60,40) rotate(-35)"         fill="#C9A227" opacity=".55"/>
-    <use href="#lf3b" transform="translate(200,22) rotate(25) scale(1.2)"  fill="#4A7C8E" opacity=".52"/>
-    <use href="#lf3b" transform="translate(360,48) rotate(-10) scale(.9)"  fill="#C0614A" opacity=".55"/>
-    <use href="#lf3b" transform="translate(520,25) rotate(20)"         fill="#C9A227" opacity=".50"/>
-    <use href="#lf3b" transform="translate(680,50) rotate(-5) scale(1.1)"  fill="#4A7C8E" opacity=".55"/>
-    <use href="#lf3b" transform="translate(850,20) rotate(30) scale(.88)"  fill="#C0614A" opacity=".58"/>
-    <use href="#lf3b" transform="translate(1010,44) rotate(-18) scale(1.15)" fill="#E8917A" opacity=".48"/>
-    <use href="#lf3b" transform="translate(1180,28) rotate(15)"        fill="#C9A227" opacity=".55"/>
-    <use href="#lf3b" transform="translate(1360,42) rotate(-25)"       fill="#C0614A" opacity=".52"/>
+    <use href="#leaf" transform="translate(60,40) rotate(-35)"         fill="#C9A227" opacity=".55"/>
+    <use href="#leaf" transform="translate(200,22) rotate(25) scale(1.2)"  fill="#4A7C8E" opacity=".52"/>
+    <use href="#leaf" transform="translate(360,48) rotate(-10) scale(.9)"  fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(520,25) rotate(20)"         fill="#C9A227" opacity=".50"/>
+    <use href="#leaf" transform="translate(680,50) rotate(-5) scale(1.1)"  fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(850,20) rotate(30) scale(.88)"  fill="#C0614A" opacity=".58"/>
+    <use href="#leaf" transform="translate(1010,44) rotate(-18) scale(1.15)" fill="#E8917A" opacity=".48"/>
+    <use href="#leaf" transform="translate(1180,28) rotate(15)"        fill="#C9A227" opacity=".55"/>
+    <use href="#leaf" transform="translate(1360,42) rotate(-25)"       fill="#C0614A" opacity=".52"/>
   </svg>
 </div>
 
@@ -379,7 +411,7 @@
       <div class="accordion-item">
         <button class="accordion-trigger" aria-expanded="false">
           <span>Qu'est-ce que c'est&nbsp;?</span>
-          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-chevron"/></svg></span>
         </button>
         <div class="accordion-panel" hidden>
           <p>La réflexologie cranio-sacrée est une approche manuelle douce qui agit sur le <strong>système cranio-sacré</strong> — un système hydraulique qui irrigue notre cerveau et notre moelle épinière via le liquide céphalo-rachidien.</p>
@@ -389,7 +421,7 @@
       <div class="accordion-item">
         <button class="accordion-trigger" aria-expanded="false">
           <span>Comment ça se passe&nbsp;?</span>
-          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-chevron"/></svg></span>
         </button>
         <div class="accordion-panel" hidden>
           <p>Vous êtes allongé(e) sur le dos, habillé(e), dans un état de détente profonde. Les touches sont extrêmement légères — parfois à peine perceptibles — mais leurs effets peuvent être remarquablement profonds.</p>
@@ -399,7 +431,7 @@
       <div class="accordion-item">
         <button class="accordion-trigger" aria-expanded="false">
           <span>Pour quoi faire&nbsp;?</span>
-          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="acc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><use href="#ic-chevron"/></svg></span>
         </button>
         <div class="accordion-panel" hidden>
           <p>Cette approche est particulièrement indiquée pour&nbsp;:</p>
@@ -462,17 +494,16 @@
 <!-- ─── Séparateur ─── -->
 <div class="sep" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf4" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,45 C240,88 600,5 900,55 C1080,80 1260,15 1440,48 L1440,90 L0,90Z" fill="#FAF6F0"/>
-    <use href="#lf4" transform="translate(80,32) rotate(-28)"         fill="#C0614A" opacity=".60"/>
-    <use href="#lf4" transform="translate(230,18) rotate(22) scale(1.2)"  fill="#4A7C8E" opacity=".55"/>
-    <use href="#lf4" transform="translate(410,46) rotate(-14) scale(.9)"  fill="#C9A227" opacity=".58"/>
-    <use href="#lf4" transform="translate(580,24) rotate(28)"         fill="#E8917A" opacity=".52"/>
-    <use href="#lf4" transform="translate(740,48) rotate(-6) scale(1.1)"  fill="#C0614A" opacity=".55"/>
-    <use href="#lf4" transform="translate(920,20) rotate(35) scale(.86)"  fill="#4A7C8E" opacity=".60"/>
-    <use href="#lf4" transform="translate(1080,42) rotate(-22) scale(1.15)" fill="#C9A227" opacity=".52"/>
-    <use href="#lf4" transform="translate(1255,26) rotate(12)"        fill="#C0614A" opacity=".58"/>
-    <use href="#lf4" transform="translate(1400,40) rotate(-32)"       fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(80,32) rotate(-28)"         fill="#C0614A" opacity=".60"/>
+    <use href="#leaf" transform="translate(230,18) rotate(22) scale(1.2)"  fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(410,46) rotate(-14) scale(.9)"  fill="#C9A227" opacity=".58"/>
+    <use href="#leaf" transform="translate(580,24) rotate(28)"         fill="#E8917A" opacity=".52"/>
+    <use href="#leaf" transform="translate(740,48) rotate(-6) scale(1.1)"  fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(920,20) rotate(35) scale(.86)"  fill="#4A7C8E" opacity=".60"/>
+    <use href="#leaf" transform="translate(1080,42) rotate(-22) scale(1.15)" fill="#C9A227" opacity=".52"/>
+    <use href="#leaf" transform="translate(1255,26) rotate(12)"        fill="#C0614A" opacity=".58"/>
+    <use href="#leaf" transform="translate(1400,40) rotate(-32)"       fill="#4A7C8E" opacity=".55"/>
   </svg>
 </div>
 
@@ -514,17 +545,16 @@
 <!-- ─── Séparateur ─── -->
 <div class="sep" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf5" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,48 C360,88 720,8 1080,52 C1260,72 1380,30 1440,50 L1440,90 L0,90Z" fill="#FDF4F2"/>
-    <use href="#lf5" transform="translate(65,34) rotate(-30)"         fill="#4A7C8E" opacity=".58"/>
-    <use href="#lf5" transform="translate(220,18) rotate(24) scale(1.2)"  fill="#C0614A" opacity=".55"/>
-    <use href="#lf5" transform="translate(390,46) rotate(-12) scale(.88)" fill="#C9A227" opacity=".60"/>
-    <use href="#lf5" transform="translate(560,22) rotate(32)"         fill="#4A7C8E" opacity=".52"/>
-    <use href="#lf5" transform="translate(720,48) rotate(-8) scale(1.1)"  fill="#C0614A" opacity=".55"/>
-    <use href="#lf5" transform="translate(895,20) rotate(20) scale(.9)"   fill="#C9A227" opacity=".58"/>
-    <use href="#lf5" transform="translate(1060,44) rotate(-26) scale(1.15)" fill="#E8917A" opacity=".50"/>
-    <use href="#lf5" transform="translate(1235,26) rotate(14)"        fill="#4A7C8E" opacity=".58"/>
-    <use href="#lf5" transform="translate(1390,40) rotate(-28)"       fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(65,34) rotate(-30)"         fill="#4A7C8E" opacity=".58"/>
+    <use href="#leaf" transform="translate(220,18) rotate(24) scale(1.2)"  fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(390,46) rotate(-12) scale(.88)" fill="#C9A227" opacity=".60"/>
+    <use href="#leaf" transform="translate(560,22) rotate(32)"         fill="#4A7C8E" opacity=".52"/>
+    <use href="#leaf" transform="translate(720,48) rotate(-8) scale(1.1)"  fill="#C0614A" opacity=".55"/>
+    <use href="#leaf" transform="translate(895,20) rotate(20) scale(.9)"   fill="#C9A227" opacity=".58"/>
+    <use href="#leaf" transform="translate(1060,44) rotate(-26) scale(1.15)" fill="#E8917A" opacity=".50"/>
+    <use href="#leaf" transform="translate(1235,26) rotate(14)"        fill="#4A7C8E" opacity=".58"/>
+    <use href="#leaf" transform="translate(1390,40) rotate(-28)"       fill="#C0614A" opacity=".55"/>
   </svg>
 </div>
 
@@ -592,30 +622,17 @@
         <!-- Mercredi -->
         <div class="horaire-card" role="listitem">
           <div class="horaire-jour">
-            <svg class="horaire-cal" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-              <rect x="2" y="4" width="24" height="22" rx="4" stroke="currentColor" stroke-width="1.6"/>
-              <path d="M2 11h24" stroke="currentColor" stroke-width="1.6"/>
-              <path d="M9 2v4 M19 2v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-              <circle cx="9" cy="18" r="1.5" fill="currentColor"/>
-              <circle cx="14" cy="18" r="1.5" fill="currentColor"/>
-              <circle cx="19" cy="18" r="1.5" fill="currentColor"/>
-            </svg>
+            <svg class="horaire-cal" viewBox="0 0 28 28" aria-hidden="true"><use href="#ic-cal"/></svg>
             <span>Mercredi</span>
           </div>
           <div class="horaire-slots">
             <div class="horaire-slot horaire-slot--off">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M10 2v2 M10 16v2 M2 10h2 M16 10h2 M4.2 4.2l1.4 1.4 M14.4 14.4l1.4 1.4 M4.2 15.8l1.4-1.4 M14.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#ic-sun"/></svg>
               <span class="slot-label">Matin</span>
               <span class="slot-closed">Fermé</span>
             </div>
             <div class="horaire-slot horaire-slot--open">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M3 14a7 7 0 0114 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                <path d="M10 7v2 M6 8.5l1 1.7 M14 8.5l-1 1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#ic-moon"/></svg>
               <span class="slot-label">Après-midi</span>
               <strong class="slot-time">14h – 17h30</strong>
             </div>
@@ -625,31 +642,17 @@
         <!-- Vendredi -->
         <div class="horaire-card" role="listitem">
           <div class="horaire-jour">
-            <svg class="horaire-cal" viewBox="0 0 28 28" fill="none" aria-hidden="true">
-              <rect x="2" y="4" width="24" height="22" rx="4" stroke="currentColor" stroke-width="1.6"/>
-              <path d="M2 11h24" stroke="currentColor" stroke-width="1.6"/>
-              <path d="M9 2v4 M19 2v4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
-              <circle cx="9" cy="18" r="1.5" fill="currentColor"/>
-              <circle cx="14" cy="18" r="1.5" fill="currentColor"/>
-              <circle cx="19" cy="18" r="1.5" fill="currentColor"/>
-              <circle cx="9" cy="23" r="1.5" fill="currentColor"/>
-            </svg>
+            <svg class="horaire-cal" viewBox="0 0 28 28" aria-hidden="true"><use href="#ic-cal-fri"/></svg>
             <span>Vendredi</span>
           </div>
           <div class="horaire-slots">
             <div class="horaire-slot horaire-slot--open">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <circle cx="10" cy="10" r="4" stroke="currentColor" stroke-width="1.5"/>
-                <path d="M10 2v2 M10 16v2 M2 10h2 M16 10h2 M4.2 4.2l1.4 1.4 M14.4 14.4l1.4 1.4 M4.2 15.8l1.4-1.4 M14.4 5.6l1.4-1.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#ic-sun"/></svg>
               <span class="slot-label">Matin</span>
               <strong class="slot-time">9h – 12h</strong>
             </div>
             <div class="horaire-slot horaire-slot--open">
-              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                <path d="M3 14a7 7 0 0114 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-                <path d="M10 7v2 M6 8.5l1 1.7 M14 8.5l-1 1.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              </svg>
+              <svg viewBox="0 0 20 20" aria-hidden="true"><use href="#ic-moon"/></svg>
               <span class="slot-label">Après-midi</span>
               <strong class="slot-time">14h – 17h30</strong>
             </div>
@@ -673,17 +676,16 @@
 <!-- ─── Séparateur ─── -->
 <div class="sep" aria-hidden="true">
   <svg viewBox="0 0 1440 90" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-    <defs><path id="lf6" d="M0,0 C7,-20 24,-22 28,-4 C24,14 7,16 0,0Z"/></defs>
     <path d="M0,42 C240,85 600,5 900,48 C1100,72 1280,18 1440,45 L1440,90 L0,90Z" fill="#EBF3F6"/>
-    <use href="#lf6" transform="translate(75,30) rotate(-32)"         fill="#C0614A" opacity=".58"/>
-    <use href="#lf6" transform="translate(215,16) rotate(22) scale(1.25)"  fill="#4A7C8E" opacity=".55"/>
-    <use href="#lf6" transform="translate(395,46) rotate(-14) scale(.9)"   fill="#C9A227" opacity=".60"/>
-    <use href="#lf6" transform="translate(570,22) rotate(28)"         fill="#C0614A" opacity=".52"/>
-    <use href="#lf6" transform="translate(735,48) rotate(-6) scale(1.1)"   fill="#E8917A" opacity=".55"/>
-    <use href="#lf6" transform="translate(900,18) rotate(35) scale(.88)"   fill="#4A7C8E" opacity=".58"/>
-    <use href="#lf6" transform="translate(1065,44) rotate(-22) scale(1.2)" fill="#C9A227" opacity=".52"/>
-    <use href="#lf6" transform="translate(1240,28) rotate(12)"        fill="#C0614A" opacity=".60"/>
-    <use href="#lf6" transform="translate(1400,42) rotate(-30)"       fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(75,30) rotate(-32)"         fill="#C0614A" opacity=".58"/>
+    <use href="#leaf" transform="translate(215,16) rotate(22) scale(1.25)"  fill="#4A7C8E" opacity=".55"/>
+    <use href="#leaf" transform="translate(395,46) rotate(-14) scale(.9)"   fill="#C9A227" opacity=".60"/>
+    <use href="#leaf" transform="translate(570,22) rotate(28)"         fill="#C0614A" opacity=".52"/>
+    <use href="#leaf" transform="translate(735,48) rotate(-6) scale(1.1)"   fill="#E8917A" opacity=".55"/>
+    <use href="#leaf" transform="translate(900,18) rotate(35) scale(.88)"   fill="#4A7C8E" opacity=".58"/>
+    <use href="#leaf" transform="translate(1065,44) rotate(-22) scale(1.2)" fill="#C9A227" opacity=".52"/>
+    <use href="#leaf" transform="translate(1240,28) rotate(12)"        fill="#C0614A" opacity=".60"/>
+    <use href="#leaf" transform="translate(1400,42) rotate(-30)"       fill="#4A7C8E" opacity=".55"/>
   </svg>
 </div>
 
@@ -777,18 +779,17 @@
   <!-- Bandeau floral en haut du footer -->
   <div class="footer-floral" aria-hidden="true">
     <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
-      <defs><path id="lff" d="M0,0 C5,-15 18,-17 22,-3 C18,11 5,12 0,0Z"/></defs>
       <path d="M0,30 C360,60 720,0 1080,35 C1260,50 1380,18 1440,30 L1440,60 L0,60Z" fill="#3A6070"/>
-      <use href="#lff" transform="translate(55,22) rotate(-25)"        fill="#FAF6F0" opacity=".20"/>
-      <use href="#lff" transform="translate(170,12) rotate(18) scale(1.2)"  fill="#C9A227" opacity=".35"/>
-      <use href="#lff" transform="translate(320,28) rotate(-14) scale(.9)"  fill="#FAF6F0" opacity=".18"/>
-      <use href="#lff" transform="translate(480,14) rotate(30)"        fill="#E8917A" opacity=".28"/>
-      <use href="#lff" transform="translate(640,30) rotate(-6) scale(1.15)" fill="#FAF6F0" opacity=".22"/>
-      <use href="#lff" transform="translate(800,12) rotate(22) scale(.88)"  fill="#C9A227" opacity=".32"/>
-      <use href="#lff" transform="translate(960,28) rotate(-20) scale(1.1)" fill="#FAF6F0" opacity=".20"/>
-      <use href="#lff" transform="translate(1120,16) rotate(14)"       fill="#E8917A" opacity=".30"/>
-      <use href="#lff" transform="translate(1280,26) rotate(-28)"      fill="#C9A227" opacity=".28"/>
-      <use href="#lff" transform="translate(1400,18) rotate(20) scale(.95)" fill="#FAF6F0" opacity=".22"/>
+      <use href="#leaf-sm" transform="translate(55,22) rotate(-25)"        fill="#FAF6F0" opacity=".20"/>
+      <use href="#leaf-sm" transform="translate(170,12) rotate(18) scale(1.2)"  fill="#C9A227" opacity=".35"/>
+      <use href="#leaf-sm" transform="translate(320,28) rotate(-14) scale(.9)"  fill="#FAF6F0" opacity=".18"/>
+      <use href="#leaf-sm" transform="translate(480,14) rotate(30)"        fill="#E8917A" opacity=".28"/>
+      <use href="#leaf-sm" transform="translate(640,30) rotate(-6) scale(1.15)" fill="#FAF6F0" opacity=".22"/>
+      <use href="#leaf-sm" transform="translate(800,12) rotate(22) scale(.88)"  fill="#C9A227" opacity=".32"/>
+      <use href="#leaf-sm" transform="translate(960,28) rotate(-20) scale(1.1)" fill="#FAF6F0" opacity=".20"/>
+      <use href="#leaf-sm" transform="translate(1120,16) rotate(14)"       fill="#E8917A" opacity=".30"/>
+      <use href="#leaf-sm" transform="translate(1280,26) rotate(-28)"      fill="#C9A227" opacity=".28"/>
+      <use href="#leaf-sm" transform="translate(1400,18) rotate(20) scale(.95)" fill="#FAF6F0" opacity=".22"/>
     </svg>
   </div>
 
